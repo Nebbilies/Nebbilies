@@ -16,20 +16,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 45.7mb of code in 10320 edited files across 1132 commits</small>
+                <small>estimation from 45.7mb of code in 10324 edited files across 1133 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="297.8275196306139" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="297.8275196306139" y="0" width="78.40440234102743" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="376.2319219716413" y="0" width="57.030648362127046" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="433.26257033376834" y="0" width="14.340354053245816" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="447.6029243870142" y="0" width="5.503177247771921" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="453.1061016347861" y="0" width="3.157648528465632" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="456.26375016325176" y="0" width="1.992457242600066" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="458.2562074058518" y="0" width="1.7437925941481944" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="297.88945668594835" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="297.88945668594835" y="0" width="78.37445806321162" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="376.26391474915994" y="0" width="57.00886716709741" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="433.2727819162574" y="0" width="14.33487717270179" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="447.60765908895917" y="0" width="5.501075469511305" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="453.1087345584705" y="0" width="3.156442556581939" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="456.2651771150524" y="0" width="1.9916962815898784" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="458.2568733966422" y="0" width="1.7431266033577126" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -42,7 +42,7 @@
                             </div>
                             <small>
                                 <div>6.45 MB</div>
-                                <div>64.75%</div>
+                                <div>64.76%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -54,7 +54,7 @@
                             </div>
                             <small>
                                 <div>1.24 MB</div>
-                                <div>12.4%</div>
+                                <div>12.39%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -193,7 +193,7 @@
                 <div class="row">
                     <section class="largeable-column-fields">
                         <div class="field" style="padding-left: 31px">
-                            <b style="color: #43FD3B">Your fortune: Good news will come to you by mail</b>
+                            <b style="color: #00CBB0">Your fortune: ｷﾀ━━━━━━(ﾟ∀ﾟ)━━━━━━ !!!!</b>
                         </div>
                     </section>
                 </div>
